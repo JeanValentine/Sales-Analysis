@@ -57,6 +57,5 @@ As a data scientist, you must perform the following steps on the enclosed data:
 
 # Output: 
 ![OUTPUT](Screenshot1.png)
-![OUTPUT](Screenshot2.png)
 ![OUTPUT](Screenshot3.png)
 ![OUTPUT](Screenshot4.png)
