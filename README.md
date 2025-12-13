@@ -56,7 +56,7 @@ As a data scientist, you must perform the following steps on the enclosed data:
   * Use the Seaborn distribution plot for any other statistical plotting.
 
 # Output: 
-![OUTPUT](Screenshot 2025-12-12 235042.png)
-![OUTPUT](Screenshot 2025-12-12 235134.png)
-![OUTPUT](Screenshot 2025-12-12 235154.png)
-![OUTPUT](Screenshot 2025-12-12 235234.png)
+![OUTPUT](Screenshot1.png)
+![OUTPUT](Screenshot2.png)
+![OUTPUT](Screenshot3.png)
+![OUTPUT](Screenshot4.png)
