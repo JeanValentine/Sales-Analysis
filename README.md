@@ -54,3 +54,9 @@ As a data scientist, you must perform the following steps on the enclosed data:
 * Use suitable graphs, plots, and analysis reports in the report, along with recommendations. Note that various aspects of analysis require different graphs and plots.
   * Use a box plot for descriptive statistics.
   * Use the Seaborn distribution plot for any other statistical plotting.
+
+# Output: 
+![OUTPUT]()
+![OUTPUT]()
+![OUTPUT]()
+![OUTPUT]()
